@@ -1,0 +1,7 @@
+{
+  "name": "NeuroFleetX - AI Urban Mobility",
+  "description": "A next-generation AI-driven platform for urban mobility optimization, featuring real-time fleet tracking, predictive maintenance, and intelligent routing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
